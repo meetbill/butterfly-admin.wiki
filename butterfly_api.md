@@ -25,3 +25,5 @@
 > * data: 必须返回一个具有 key-value 结构的对象。
 
 status、msg 和 data 字段为接口返回的必要字段。
+
+详情见：https://baidu.gitee.io/amis/zh-CN/docs/types/api
