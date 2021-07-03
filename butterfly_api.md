@@ -41,7 +41,6 @@ status、msg 和 data 字段为接口返回的必要字段。
     "url": "/wuxing/section_list",
     "adaptor":"var data = {status: 0,msg:'ok',data:{items:[{'namespace':'ceshi'}]}};return data;"
     #"adaptor": "var data = {status: 0,msg: payload.stat}; data.data = {items: payload.data.list,count: payload.data.total};return data;"
-
 },
 
 ```
