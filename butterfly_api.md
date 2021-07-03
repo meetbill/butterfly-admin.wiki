@@ -29,10 +29,21 @@ status、msg 和 data 字段为接口返回的必要字段。
 详情见：https://baidu.gitee.io/amis/zh-CN/docs/types/api
 
 ## 2.2 适配 butterfly 例子
+接收适配器器暴露以下参数以供用户进行操作:
+
+> * payload：当前请求的响应 payload，即 response.data
+> * response：当前请求的原始响应
+
+> 例子
 ```
 "api": {
     "method": "get",
     "url": "/wuxing/section_list",
     "adaptor":"var data = {status: 0,msg:'ok',data:{items:[{'namespace':'ceshi'}]}};return data;"
+    #"adaptor": "var data = {status: 0,msg: payload.stat}; data.data = {items: payload.data.list,count: payload.data.total};return data;"
+
 },
+
 ```
+
+
