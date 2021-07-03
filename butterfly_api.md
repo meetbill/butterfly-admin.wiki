@@ -9,7 +9,7 @@
 详情见：https://github.com/meetbill/butterfly/wiki/butterfly_requestflow
 
 # 2 amis
-## 2.1 amis 
+## 2.1 amis 要求的返回格式
 所有配置在 amis 组件中的接口，都要符合下面的返回格式
 ```
 {
@@ -27,3 +27,12 @@
 status、msg 和 data 字段为接口返回的必要字段。
 
 详情见：https://baidu.gitee.io/amis/zh-CN/docs/types/api
+
+## 2.2 适配 butterfly 例子
+```
+"api": {
+    "method": "get",
+    "url": "/wuxing/section_list",
+    "adaptor":"var data = {status: 0,msg:'ok',data:{items:[{'namespace':'ceshi'}]}};return data;"
+},
+```
