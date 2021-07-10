@@ -42,5 +42,15 @@ status、msg 和 data 字段为接口返回的必要字段。
     "adaptor": "if (payload.stat == 'OK') {return {status: 0, msg:'OK', data:{items: payload.data.list,count: payload.data.total}};} else {return {status: 1, msg:payload.stat, data:{items: [],count: 0}};};"
 },
 ```
+## 2.3 amis 请求 butterfly 时带用户名 handler
+> API 发送适配器
+```
+modifier = {
+    headers: {
+        ...headers, // 原来的 headers
+        x_username: headers.AMIS_USER // 新加的
+    }
+};
+```
 
 
