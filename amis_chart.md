@@ -1,0 +1,61 @@
+# chart
+
+# 1 页面 json
+```
+{
+    "type": "grid",
+    "className": "m-t-lg",
+    "columns": [
+        {
+            "type": "chart",
+            "name": "chart1",
+            "initFetch": true,
+            "api": "https://3xsw4ap8wah59.cfc-execute.bj.baidubce.com/api/amis-mock/mock2/chart/chart?name=$name&starttime=${starttime}&endtime=${endtime}"
+    }
+  ]
+}
+```
+
+# 2 api 接口
+```
+{
+   "msg" : "ok",
+   "status" : 0,
+   "data" : {
+      "yAxis" : {},
+      "xAxis" : {
+         "data" : [
+            "衬衫",
+            "羊毛衫",
+            "雪纺衫",
+            "裤子",
+            "高跟鞋",
+            "袜子"
+         ]
+      },
+      "tooltip" : {},
+      "legend" : {
+         "data" : [
+            "销量"
+         ]
+      },
+      "title" : {
+         "text" : "销售情况"
+      },
+      "series" : [
+         {
+            "name" : "销量",
+            "data" : [
+               50,
+               81,
+               50,
+               98,
+               46,
+               65
+            ],
+            "type" : "bar"
+         }
+      ]
+   }
+}
+```
