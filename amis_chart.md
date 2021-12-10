@@ -61,3 +61,21 @@
 ```
 # 3 图表下钻
 下钻是指在点击本图表的某一部分时，可以打开一个新的图表或超链接，进而查看与图表此部分相关的详细信息。
+```
+ {
+      "type": "grid",
+      "className": "m-t-lg",
+      "columns": [
+        {
+          "type": "chart",
+          "name": "retstat_ratio",
+          "initFetch": true,
+          "api": "http://xxx:xxx_port/xingqiao/statistics_retstat_ratio?job_type=unit_migrate",
+          "clickAction": {
+            "actionType": "link",
+            "link": "/xingqiao/list_jobs?page_index=1&job_type=unit_migrate&ret_stat=${name}"
+          }
+        }
+      ]
+    }
+```
